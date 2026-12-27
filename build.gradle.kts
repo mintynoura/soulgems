@@ -31,6 +31,13 @@ java {
 	toolchain.languageVersion = JavaLanguageVersion.of(25)
 }
 
+fabricApi {
+	configureDataGeneration {
+		client = true
+		modId = "soulgems"
+	}
+}
+
 tasks.processResources {
 	val user: String by project
 	val authors: String by project

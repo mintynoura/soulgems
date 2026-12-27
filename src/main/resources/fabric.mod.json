@@ -16,9 +16,9 @@
 		"sources": "${sources}"
 	},
 	"license": "${license}",
-	"icon": "assets/${modId}/icon.png",
+	"icon": "assets/soulgems/icon.png",
 	"mixins": [
-		"${modId}.mixins.json"
+		"soulgems.mixins.json"
 	],
 	"depends": {
 		"minecraft": ">=${minecraftVersion}",
@@ -32,6 +32,9 @@
 			"io.github.mintynoura.soulgems.Soulgems"
 		],
 		"client": [
+		],
+		"fabric-datagen": [
+			"io.github.mintynoura.soulgems.datagen.SoulgemsDataGenerator"
 		]
 	}
 }
