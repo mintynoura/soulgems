@@ -9,6 +9,8 @@ import net.minecraft.world.item.Item;
 public class SoulgemsItemIds {
 	public static final ResourceKey<Item> SOULGEM = create("soulgem");
 	public static final ResourceKey<Item> STRENGTH_CANDY = create("strength_candy");
+	public static final ResourceKey<Item> INVISIBILITY_CANDY = create("invisibility_candy");
+	public static final ResourceKey<Item> RESISTANCE_CANDY = create("resistance_candy");
 
 	public static ResourceKey<Item> create(String name) {
 		return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Soulgems.ID, name));
