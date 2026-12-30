@@ -32,6 +32,7 @@
 			"io.github.mintynoura.soulgems.Soulgems"
 		],
 		"client": [
+			"io.github.mintynoura.soulgems.client.SoulgemsClient"
 		],
 		"fabric-datagen": [
 			"io.github.mintynoura.soulgems.datagen.SoulgemsDataGenerator"

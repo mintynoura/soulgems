@@ -1,9 +1,6 @@
 package io.github.mintynoura.soulgems;
 
-import io.github.mintynoura.soulgems.registry.SoulgemsComponents;
-import io.github.mintynoura.soulgems.registry.SoulgemsEffects;
-import io.github.mintynoura.soulgems.registry.SoulgemsItems;
-import io.github.mintynoura.soulgems.registry.SoulgemsLootEvents;
+import io.github.mintynoura.soulgems.registry.*;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -19,5 +16,7 @@ public class Soulgems implements ModInitializer {
 		SoulgemsComponents.initialize();
 		SoulgemsEffects.initialize();
 		SoulgemsLootEvents.initialize();
+		SoulgemsSoundEvents.initialize();
+		SoulgemsParticleTypes.initialize();
 	}
 }

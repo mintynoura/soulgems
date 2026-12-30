@@ -1,0 +1,17 @@
+package io.github.mintynoura.soulgems.registry;
+
+import io.github.mintynoura.soulgems.Soulgems;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.sounds.SoundEvent;
+
+public class SoulgemsSoundEvents {
+	public static final SoundEvent SOULGEM_USE = register("item.soulgem.use");
+
+	public static SoundEvent register(String name) {
+		return Registry.register(BuiltInRegistries.SOUND_EVENT, Identifier.fromNamespaceAndPath(Soulgems.ID, name), SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Soulgems.ID, name)));
+	}
+
+	public static void initialize() {}
+}

@@ -2,5 +2,7 @@
 	"item.soulgems.soulgem": "Soulgem",
 	"item.soulgems.strength_candy": "Strength Candy",
 	"item.soulgems.invisibility_candy": "Invisibility Candy",
-	"item.soulgems.resistance_candy": "Resistance Candy"
+	"item.soulgems.resistance_candy": "Resistance Candy",
+
+	"subtitles.soulgems.item.soulgem.use": "Soulgem breaks"
 }

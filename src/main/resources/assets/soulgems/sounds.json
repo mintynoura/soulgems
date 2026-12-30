@@ -1,0 +1,11 @@
+{
+	"item.soulgem.use": {
+		"subtitle": "subtitles.soulgems.item.soulgem.use",
+		"sounds": [
+			{
+				"name": "block.amethyst_block.break",
+				"type": "event"
+			}
+		]
+	}
+}
