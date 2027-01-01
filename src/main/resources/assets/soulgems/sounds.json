@@ -7,5 +7,15 @@
 				"type": "event"
 			}
 		]
+	},
+	"item.looter_coin.use": {
+		"subtitle": "subtitles.soulgems.item.looter_coin.use",
+		"sounds": [
+			{
+				"name": "block.chain.break",
+				"pitch": 1.7,
+				"type": "event"
+			}
+		]
 	}
 }

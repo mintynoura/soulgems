@@ -8,6 +8,7 @@ import net.minecraft.sounds.SoundEvent;
 
 public class SoulgemsSoundEvents {
 	public static final SoundEvent SOULGEM_USE = register("item.soulgem.use");
+	public static final SoundEvent LOOTER_COIN_USE = register("item.looter_coin.use");
 
 	public static SoundEvent register(String name) {
 		return Registry.register(BuiltInRegistries.SOUND_EVENT, Identifier.fromNamespaceAndPath(Soulgems.ID, name), SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Soulgems.ID, name)));
