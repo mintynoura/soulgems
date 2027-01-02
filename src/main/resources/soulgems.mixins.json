@@ -4,6 +4,7 @@
 	"package": "io.github.mintynoura.soulgems.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
+		"AllayMixin",
 		"EnchantedCountIncreaseFunctionMixin",
 		"EnchantmentHelperMixin",
 		"ItemMixin",

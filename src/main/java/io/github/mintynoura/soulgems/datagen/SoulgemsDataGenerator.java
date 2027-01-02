@@ -8,5 +8,6 @@ public class SoulgemsDataGenerator implements DataGeneratorEntrypoint {
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
 		pack.addProvider(SoulgemsModelProvider::new);
+		pack.addProvider(SoulgemsLootTableProvider::new);
 	}
 }
